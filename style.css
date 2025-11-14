@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Buy premium digital products in Pakistan — planners, templates, printables, and more. Instant downloads, creative tools, and easy online payments.">
+  <title>DigitalEase | Digital Products Shop in Pakistan</title>
+  <style>
+    /* ====== GLOBAL STYLES ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+
+    h1, h2, h3 {
+      color: #222;
+    }
+
+    a {
+      text-decoration: none;
+      color: #fff;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background: #006b5e;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    /* ====== HERO ====== */
+    .hero {
+      background: linear-gradient(to right, #006b5e, #00a58c);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+
+    .hero .btn {
+      background: white;
+      color: #006b5e;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .hero .btn:hover {
+      background: #004d43;
+      color: white;
+    }
+
+    /* ====== SERVICES ====== */
+    .services {
+      background: white;
+      text-align: center;
+    }
+
+    .services h2 {
+      margin-bottom: 30px;
+    }
+
+    .service-box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .service {
+      background: #f4f4f4;
+      border-radius: 10px;
+      padding: 20px;
+      width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .service:hover {
+      transform: translateY(-5px);
+    }
+
+    /* ====== PRODUCTS ====== */
+    .products {
+      text-align: center;
+      background: #f9f9f9;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .product {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      width: 270px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .product:hover {
+      transform: scale(1.05);
+    }
+
+    .product h3 {
+      margin: 10px 0;
+    }
+
+    .btn-shop {
+      display: inline-block;
+      background: #006b5e;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 25px;
+      font-size: 0.9rem;
+      margin-top: 10px;
+    }
+
+    /* ====== TESTIMONIALS ====== */
+    .testimonials {
+      background: white;
+      text-align: center;
+    }
+
+    .testimonial-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .testimonial {
+      background: #f4f4f4;
+      border-radius: 10px;
+      padding: 20px;
+      width: 300px;
+      font-style: italic;
+    }
+
+    .testimonial span {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #006b5e;
+    }
+
+    /* ====== CONTACT ====== */
+    .contact {
+      background: #f9f9f9;
+      text-align: center;
+    }
+
+    .contact form {
+      max-width: 500px;
+      margin: 30px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact input, .contact textarea {
+      padding: 12px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    .contact button {
+      background: #006b5e;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: #004d43;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background: #006b5e;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 768px) {
+      .service, .product, .testimonial {
+        width: 90%;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>DigitalEase</h1>
+    <p>Your Trusted Digital Products Shop in Pakistan</p>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h2>Empower Your Digital Life</h2>
+    <p>Download premium planners, templates, and printables instantly — designed in Pakistan for creators worldwide.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services container">
+    <h2>Our Services</h2>
+    <div class="service-box">
+      <div class="service">
+        <h3>Custom Canva Templates</h3>
+        <p>Beautifully designed editable templates for social media, eBooks, and branding kits.</p>
+      </div>
+      <div class="service">
+        <h3>Digital Planners</h3>
+        <p>Organize your goals, tasks, and life with interactive GoodNotes & Notability planners.</p>
+      </div>
+      <div class="service">
+        <h3>Printable Art & Journals</h3>
+        <p>Decorate your space or improve your mindset with inspiring printable downloads.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="products container" id="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://via.placeholder.com/250x180" alt="Digital Planner">
+        <h3>2025 Digital Planner</h3>
+        <p>All-in-one GoodNotes planner for productivity and focus.</p>
+        <a href="#" class="btn-shop">Buy Now</a>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/250x180" alt="Canva Template">
+        <h3>Canva Business Kit</h3>
+        <p>50+ editable templates for branding your business easily.</p>
+        <a href="#" class="btn-shop">Buy Now</a>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/250x180" alt="Printable Journal">
+        <h3>Self-Care Journal</h3>
+        <p>Printable worksheets for daily reflection and growth.</p>
+        <a href="#" class="btn-shop">Buy Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="testimonials container">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        “The digital planner was so easy to use and helped me stay organized!”
+        <span>- Ayesha, Karachi</span>
+      </div>
+      <div class="testimonial">
+        “Loved the Canva templates — they saved me hours of work.”
+        <span>- Hassan, Lahore</span>
+      </div>
+      <div class="testimonial">
+        “Fast download and amazing quality. Highly recommended!”
+        <span>- Sara, Islamabad</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact container">
+    <h2>Contact Us</h2>
+    <p>Have a question or need a custom design? We’d love to hear from you.</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 DigitalEase.pk | Designed in Pakistan | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
